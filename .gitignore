@@ -1,0 +1,28 @@
+# Model weights and checkpoints — too large for GitHub
+outputs/
+lora_model*/
+prompt_pilot_lora/
+model/
+*.bin
+*.safetensors
+*.gguf
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Full dataset (share only the sample)
+3000.jsonl
+filtered_data.jsonl
+final_collected_data.jsonl
